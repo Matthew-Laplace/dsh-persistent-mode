@@ -1,5 +1,7 @@
 # dsh-persistent-mode
 
+[![npm](https://img.shields.io/npm/v/dsh-persistent-mode)](https://www.npmjs.com/package/dsh-persistent-mode) [![license](https://img.shields.io/npm/l/dsh-persistent-mode)](LICENSE)
+
 Persistent mode for [DeepSeek Harness](https://deepseek.com): keep an agent working toward one objective across rounds until it finishes, stops, or runs out of budget.
 
 Inspired by Codex's persistent mode: after each turn the agent does not stop at "step done". It starts the next round by itself, makes concrete progress, and only ends when it can show the objective is achieved or it needs a decision that only you can make.
@@ -7,7 +9,7 @@ Inspired by Codex's persistent mode: after each turn the agent does not stop at 
 ## Install
 
 ```sh
-dsh plugin --profile <your-profile> add dsh-persistent-mode
+dsh plugin --profile <your-profile> add dsh-persistent-mode@0.1.0
 dsh <surface>            # restart the surface to load the plugin
 ```
 

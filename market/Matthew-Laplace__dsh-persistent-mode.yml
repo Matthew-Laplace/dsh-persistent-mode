@@ -1,0 +1,6 @@
+url: https://github.com/Matthew-Laplace/dsh-persistent-mode
+name: Matthew-Laplace/dsh-persistent-mode
+category: workflow
+description:
+  en: 'Persistent mode for DSH: when the agent goes idle, it queues the next round toward the same objective until the model finishes, stops, or reaches the round or wall-clock budget.'
+  zh: 'DSH 持续模式：智能体空闲后自动排队下一轮继续推进同一目标，直到模型宣布完成、主动停止，或用完轮次与时间预算。'

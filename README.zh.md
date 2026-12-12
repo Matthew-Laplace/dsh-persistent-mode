@@ -1,5 +1,7 @@
 # dsh-persistent-mode
 
+[![npm](https://img.shields.io/npm/v/dsh-persistent-mode)](https://www.npmjs.com/package/dsh-persistent-mode) [![license](https://img.shields.io/npm/l/dsh-persistent-mode)](LICENSE)
+
 给 [DeepSeek Harness](https://deepseek.com) 的持续模式插件：让智能体围绕一个目标一轮接一轮地工作，直到完成、停下，或用完预算。
 
 受 Codex 的 Persistent mode 启发：每轮结束后不会停在「这一步做完了」，而是自己开下一轮，持续做出可验证的进展，直到能拿出证据说明目标已达成，或者需要你做一个只有你能做的决定。
@@ -7,7 +9,7 @@
 ## 安装
 
 ```sh
-dsh plugin --profile <你的 profile> add dsh-persistent-mode
+dsh plugin --profile <你的 profile> add dsh-persistent-mode@0.1.0
 dsh <surface>            # 重启对应 surface 以加载插件
 ```
 
