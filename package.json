@@ -1,7 +1,7 @@
 {
   "name": "dsh-persistent-mode",
-  "version": "0.1.0",
-  "description": "Persistent mode for DeepSeek Harness: keep an agent working toward one objective across rounds until it finishes, stops, or runs out of budget.",
+  "version": "0.2.0",
+  "description": "Persistent work for DeepSeek Harness with a lead agent, parallel read-only specialists, independent review, interruptible waits and resumable rounds.",
   "license": "MIT",
   "author": "syc-ai",
   "type": "module",
@@ -35,6 +35,8 @@
     "long-horizon",
     "autonomous",
     "agent-loop",
+    "multi-agent",
+    "subagents",
     "goal",
     "rounds",
     "unattended",
