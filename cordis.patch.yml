@@ -1,0 +1,5 @@
+# Inserts the Host plugin row. Configuration is optional; every field has a default.
+- insert:
+    - id: persistent-mode
+      name: dsh-persistent-mode
+      config: {}

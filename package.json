@@ -1,0 +1,72 @@
+{
+  "name": "dsh-persistent-mode",
+  "version": "0.1.0",
+  "description": "Persistent mode for DeepSeek Harness: keep an agent working toward one objective across rounds until it finishes, stops, or runs out of budget.",
+  "license": "MIT",
+  "author": "syc-ai",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "persistent",
+    "persistent-mode",
+    "continuous",
+    "continuous-work",
+    "long-running",
+    "long-horizon",
+    "autonomous",
+    "agent-loop",
+    "goal",
+    "rounds",
+    "unattended",
+    "持续模式",
+    "持续工作",
+    "长时间任务"
+  ],
+  "engines": {
+    "node": ">=22.12.0",
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-agent": "*",
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matthew-Laplace/dsh-persistent-mode.git"
+  },
+  "homepage": "https://github.com/Matthew-Laplace/dsh-persistent-mode#readme",
+  "bugs": {
+    "url": "https://github.com/Matthew-Laplace/dsh-persistent-mode/issues"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

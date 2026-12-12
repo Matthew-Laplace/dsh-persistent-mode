@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Persistent mode",
+    "description": "Keep the agent working toward one objective across rounds, until it finishes, asks for input, or reaches the round and time budget.",
+    "detail": "docs/DETAIL.md"
+  }
+}
